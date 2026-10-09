@@ -1675,3 +1675,50 @@ Introduces a 6-type taxonomy of LLM agent tool-selection failure modes (semantic
 MemoryCPT introduces a fully end-to-end trainable agent memory pipeline with two components: an offline QAD module that distills memory construction into a compact model (reducing retrieval cost), and an online QAR module that combines reciprocal rank fusion retrieval with a GRPO-trained LoRA summarizer using cost-aware rewards. The cost-aware reward explicitly trades off answer quality against memory-lookup expense, enabling deployable memory systems that remain effective under constrained budgets. Demonstrates improvements on LoCoMo and LongMemEval benchmarks, with the end-to-end differentiable design being directly applicable to building persistent agent memory in long-horizon task settings.
 
 ---
+
+---
+
+## 2026-10-09
+
+### 2610.11794 — Memento 3: Model-Based Recursive Self-Improvement through Reflective Rulebooks
+**Authors:** Haoyu Zhao, Zhengxu Yu, Zhiyuan He, Meng Fang, Rasul Tutunov, Haitham Bou-Ammar, Weilin Luo, Jun Wang
+
+Memento 3 enables a frozen LLM to achieve recursive self-improvement (RSI) by maintaining a natural-language rulebook (semantic memory) and compiled executable code (world model hypothesis) as external mutable state. The continual loop — observe → reflect → revise rulebook → compile code → verify against replay — accepts model updates only when LLM-judged faithful and exact-replay verified, blocking inconsistent generalizations. A population of N parallel world models with shared evidence enables diverse exploration. On ARC-AGI-3, the single-model agent clears all 25 public games with RHAE 100.0 (vs Claude Opus 5's 40.7), using 44% of the human action count; an Atari Pong controller trained this way wins 21:0 without further LLM calls.
+
+---
+
+### 2610.12419 — OneSearch-VL: Unified Multimodal Deep Research Agent for Image and Video
+**Authors:** Hongyu Li, Manyuan Zhang, Kaituo Feng, Shu Chen, Dian Zheng et al.
+
+A unified multimodal deep research agent that handles single-image, multi-image, and video queries through a shared workflow of visual grounding, external retrieval, and fact composition. Preserves dependencies between localized visual anchors, entity relations, and source-supported facts across retrieval steps, enabling coherent multi-hop research over visual content.
+
+---
+
+### 2610.12374 — AgentGarden: Code Worlds for Evolving Agents
+**Authors:** Jiawei Chi, Shangchen Miao, Zhiyuan Shi, Kailu Wu, Hanyang Wang et al.
+
+Procedurally generated interactive virtual worlds implemented as executable code, designed to allow agents to evolve through exploration. Addresses the faithfulness-realism tradeoff in synthetic environments for agent training, with consistent state/rules and realistic visual distributions derived from the real world.
+
+---
+
+### 2610.12369 — Embodied Turing Machines: Stateful Code for Robot Recursive Self-Improvement
+**Authors:** Kairui Hu, Siyuan Hu, Fangzhou Hong, Zhaoxi Chen, Ziwei Liu
+
+Proposes treating the embodied world as an Turing machine whose tape is the robot's state — the policy is executable code modifying that state. This stateful code perspective enables recursive self-improvement where robots rewrite their own programs as experience grows, without parameter updates to the underlying model. Demonstrates recursive improvement on manipulation and navigation tasks.
+
+---
+
+### 2610.11171 — VAMR: Multi-Question Agentic Reasoning for Efficient Long-Form Video Understanding
+**Authors:** Runquan Gui, Hanzhu Chen, Zehao Wang, Hanxin Zhu, Xin Li et al.
+
+An agentic framework for long-form video understanding that handles multiple questions about the same recording jointly rather than through isolated tool-use trajectories. Builds shared video memory and exploration state across questions, dramatically reducing redundant video parsing and enabling coherent multi-question agentic reasoning over extended footage.
+
+---
+
+### 2610.11781 — Skill-V: Verifiable Self-Evolving Skill Library for Interactive Agents
+**Authors:** Jie Ma, Zhipeng Qian, Yufei Ma, Zihan Liang, Jiayi Ji et al.
+
+A self-evolving agent skill library with explicit verification: rather than accumulating new skills only, the system also revises previously stored skills as new evidence arrives. Verification gates skill updates to prevent regression, enabling agents to maintain a consistent and improving skill base over long interaction horizons.
+
+---
+
