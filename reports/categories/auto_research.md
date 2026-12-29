@@ -1722,3 +1722,125 @@ A self-evolving agent skill library with explicit verification: rather than accu
 
 ---
 
+
+## 2026-12-29
+
+### 2612.43164 — An Autonomous Discovery Agent for Detecting Text-to-Image Entity Hallucination in Weight Space
+**Authors:** Zixuan Qin, Leilei Gan, Sheng Guo, Fei Wu
+**Score:** 94/100
+
+An LLM agent autonomously inspects the weights and activations of frozen text-to-image models and writes executable detectors for entity hallucination (asking for a maraca, getting a pear), usable at or before the first denoising step. It sits at the intersection of your top interest (autonomous research agents) and image generation: an AI scientist doing mechanistic discovery on billion-parameter generators.
+
+---
+
+### 2612.43759 — The Laboratory as a World Model: An Agentic Physical AI Platform for Science
+**Authors:** Kaize Wu, Binxu Li, Kelsey Fu, Runchuan "Ricky" Feng, Di Yin et al.
+**Score:** 91/100
+
+LabWM is a physical-AI platform that fuses video, instrument telemetry and SOPs into a 4D laboratory world model that agents use to run and verify real experiments. A clear example of closed-loop automated science that also leans on 3D/4D reconstruction.
+
+---
+
+### 2612.45392 — Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation
+**Authors:** Shangzhe Di, Zeren Jiang, Junyu Xie, Dima Damen, Andrew Zisserman et al.
+**Score:** 91/100
+
+Evo4D keeps the world as an executable 4D Blender program authored by a coding agent, so things keep happening off-screen, then renders proxies that a video model turns into photorealistic multi-view video. Combines agentic program synthesis, 4D scene representation and camera-controlled video, all three of your areas at once.
+
+---
+
+### 2612.43629 — WorldClaw 2.0: Agentic Generation of Interactive 3D Worlds
+**Authors:** Jinpeng Li, Yuxin Wen, Keyang Ye, Hanze Jia, Yang Li et al.
+**Score:** 88/100
+
+WorldClaw 2.0 is a multi-agent system that authors and revises interactive, physically simulated 3D worlds from text, images or coarse 3D geometry. A large agentic 3D world-building pipeline relevant to both agentic systems and 3D generation.
+
+---
+
+### 2612.41826 — CRAFT: Coding Agents for Visual Tracking Controller Design
+**Authors:** Xin Chen, Qiucheng Yu, Jiao Xu, Dong Wang, Huchuan Lu et al.
+**Score:** 84/100
+
+CRAFT has coding agents rewrite the hand-written online controller of a visual tracker around frozen models, giving plain code that transfers across benchmarks. A clean agentic-optimisation design (scoping, blind composition, held-out transfer) applicable to other research loops.
+
+---
+
+### 2612.44984 — CodeVFX: Programmable Proxies for Controllable and Editable Visual Effects
+**Authors:** Yuxuan Zhang, Dongxia Liu, Jiaming Liu, Liwei Wang
+**Score:** 83/100
+
+CodeVFX encodes a visual effect as an executable program that renders a proxy video guiding a diffusion renderer, so timing, placement and appearance stay editable across rounds. Agent plus code-as-control for video editing, a design worth watching for controllable generation.
+
+---
+
+### 2612.41872 — Materialist: From Baked Appearance to Editable 3D Assets
+**Authors:** Xin Yang, Yixin Zhu, Xin Huang, Jiawei Lu, Yifei Feng et al.
+**Score:** 82/100
+
+Materialist is an agent workflow that splits baked-texture generated meshes into editable material regions, matching closed-model quality with open VLMs. Useful pattern for agentic 3D asset production: learn one narrow skill and leave decisions to the agent.
+
+---
+
+### 2612.42579 — Beyond Code or Pixels: Spatiotemporal Orchestration for Controllable Long-Form Video Generation
+**Authors:** Yihui Qu, Liming Tan, Ye Chen, Feifei Li, Feng Gu et al.
+**Score:** 80/100
+
+Polyphony is an agentic system that mixes code rendering and video synthesis over a persistent scene representation for editable long-form video. Relevant to agentic, controllable long video.
+
+---
+
+### 2612.43824 — BlenderWorks: Can Multimodal Agents Do Real Work in Blender?
+**Authors:** Tianfei Ren, Minhao Jing, Haodong Li, Yiran Zhu, Zhen Fang et al.
+**Score:** 79/100
+
+A benchmark of 67 end-to-end Blender tasks drawn from drawings, manuals and patents that tests whether coding agents deliver working 3D projects, not just convincing renders. Agents struggle with cross-view 3D coherence, rigid-body motion and non-destructive editing.
+
+---
+
+### 2612.42191 — AGE: Agentic Gaussian Editing in 3D Scenarios
+**Authors:** Hao Qin, Tesi Lin, Mingwei Wei, Yukai Sun, Mengxu Lu et al.
+**Score:** 77/100
+
+A multi-agent framework that treats 3D Gaussian editing as long-horizon decision making with feedback and 3D spatial reasoning, instead of a fixed one-shot pipeline.
+
+---
+
+### 2612.43410 — Human-Scene Graph: Agentic Body-Aware Spatial Reasoning
+**Authors:** Miroslav Purkrabek, Shihao Wu, Xuepeng Shi, Marco Manfredi
+**Score:** 76/100
+
+A benchmark and agentic representation for body-aware metric spatial reasoning over long videos, aimed at AI glasses and robots. The Human-Scene Graph improves frozen VLMs on the benchmark.
+
+---
+
+### 2612.43194 — MoMoBench: Benchmarking Agentic 3D Modeling and Motion
+**Authors:** Xiaowen Yang, Xiangkun Hu, Zhengfan Wu
+**Score:** 76/100
+
+Benchmarks LLMs at building animated Blender projects from briefs, with specialised probes that catch geometric and temporal failures static renders miss. Longer agent trajectories rarely repair a corrupted scene.
+
+---
+
+### 2612.41662 — Uni-MemRSI: Recursive Self-Improvement through Generalizable Memory for Robot-Use Agents
+**Authors:** Zefan Feng, Yaoyu Yang, Tianqi Ni, Zhi Tao, Sifan Zhou et al.
+**Score:** 76/100
+
+A non-parametric recursive self-improvement framework for robot-use agents that separates reusable manipulation tools from scene-specific parameter binding, keeping planner weights fixed.
+
+---
+
+### 2612.45090 — WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines
+**Authors:** Xu Lin
+**Score:** 74/100
+
+A control plane separating agent proposals, policy validation and execution so external agents can intervene in distributed training. It analyses failure modes such as contaminated AdamW moments after naive rollback; accuracy gains are modest.
+
+---
+
+### 2612.41623 — 3DProgramWorld: Learning Programmatic World Models for Dense 3D Dynamics
+**Authors:** Ali Bahri, Hongliang Li, Mehrdad Noori, Mahdi Beitollahi, Sobhan Hemati et al.
+**Score:** 74/100
+
+An LLM writes executable programs that predict dense action-conditioned 3D point dynamics, as an alternative to neural world models that needs far less interaction data.
+
+---
