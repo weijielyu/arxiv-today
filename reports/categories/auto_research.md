@@ -1844,3 +1844,21 @@ A control plane separating agent proposals, policy validation and execution so e
 An LLM writes executable programs that predict dense action-conditioned 3D point dynamics, as an alternative to neural world models that needs far less interaction data.
 
 ---
+
+## 2026-12-30
+
+### 2612.47029 — ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection
+**Authors:** Yifei Li, Jihang Wu, Yanran Zhang, Yu Zheng, Lei Chen, Jie Zhou, Jiwen Lu
+**Score:** 82/100
+
+ForenEvolve is an LLM agent that evolves AI-image detector programs as a sequence of pre-registered hypothesis tests, reaching 94.34% mean balanced accuracy over 12 public benchmarks, 9.12 points above the best published detector. Directly relevant to automated research: registered predictions and lineages are a way to stop an agent explaining results after the fact, with ablations testing whether the framework parts matter.
+
+---
+
+### 2612.46088 — StreamEvolve: Harness Evolution for Memory-Augmented Streaming Video Agent
+**Authors:** Sitong Gong, Tianyu Yan, Fangyuan Tu, Xinzhuo Yu, Xiang Ruan, Huchuan Lu, Bo Zheng, Kaipeng Zhang, Yunzhi Zhuge, Yifei Huang
+**Score:** 80/100
+
+StreamEvolve automatically evolves the retrieval tools and usage skills of a streaming video agent from its failures, keeping model weights and memory construction fixed. A careful self-improvement loop with an explicit guard against overfitting to the development set, a recurring problem in harness evolution.
+
+---
