@@ -1862,3 +1862,21 @@ ForenEvolve is an LLM agent that evolves AI-image detector programs as a sequenc
 StreamEvolve automatically evolves the retrieval tools and usage skills of a streaming video agent from its failures, keeping model weights and memory construction fixed. A careful self-improvement loop with an explicit guard against overfitting to the development set, a recurring problem in harness evolution.
 
 ---
+
+## 2027-01-01
+
+### 2612.49467 — How Little Does a Frozen Video Generator Need to Reconstruct a Real Video? An Agentic Method for Video Inversion
+**Authors:** Anne Harrington, A. Sophia Koepke, Alexei A. Efros
+**Score:** 93/100
+
+A multimodal agent iteratively proposes and revises text, frame and sketch conditioning to reconstruct real videos with a frozen video generator. A compact example of an agent running a propose, observe and revise loop against a measurable target, with uses in physics recovery and compression.
+
+---
+
+### 2612.49288 — MatDuet: Agentic Procedural Material Extraction from Generative Video Models
+**Authors:** Chong Zeng, Xuanda Yang, Lvmin Zhang, Miloš Hašan, Maneesh Agrawala
+**Score:** 89/100
+
+A coding agent writes Blender shader programs while a differentiable renderer fits their parameters, and fitting residuals and visual critique drive the next revision. The split between discrete agent search and continuous optimization carries over to other program-synthesis experiment loops.
+
+---
